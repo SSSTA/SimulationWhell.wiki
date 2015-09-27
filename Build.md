@@ -1,4 +1,4 @@
-# How to install this library
+# How to build this library
 ---
 
 ## Linux
