@@ -27,4 +27,11 @@ The first step is add the path of your static library to your project's preferen
 
 The second step is to add the path of include to your project's preference.
 
+And then you can use it as you wish.
+
+### Code::Blocks and other IDEs
+
+You might need to Google how to do this :)
+
+
 TODO
