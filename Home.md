@@ -22,4 +22,4 @@ You needn't to install this library, but if you want to do so, [HERE]() is the d
 [THERE]() is the usage of this repo and library, including the info of functions, actions that you have to do if there are some thing you want me to know, and other things.
 
 ## The tasks of the entering test.
-todo
+[HERE]() are the tasks.
