@@ -24,9 +24,15 @@ But the following will tell you how to use this library on your IDEs. Before tha
 There are two step to make this library can be used on Visual Studio.
 
 The first step is add the path of your static library to your project's preference.
+```
+* 项目 -> 属性 -> VC++目录 -> 库目录 => Add the path of static library to it
+* 项目 -> 属性 -> 链接器 -> 附加依赖项 => Add the file's name of static library to it
+```
 
 The second step is to add the path of include to your project's preference.
-
+```
+* 项目 -> 属性 -> VC++目录 -> 包含目录 => Add the path of "include" to it
+```
 And then you can use it as you wish.
 
 ### Code::Blocks and other IDEs
