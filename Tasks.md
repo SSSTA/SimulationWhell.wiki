@@ -26,7 +26,9 @@ And then you can install or build or do anything you need to do, by following th
 
 #Task
 
-1. First -- Initialize the library
-2. Call functions : fun57db1, fun5ab1, funa04e, func32fd3, funcd80c, func3d88, func23aa, func783a, (in the ulfunc.h).
-3.
+1. Initialize the library;
+2. Call functions : fun57db1, fun5ab1, funa04e, func32fd3, funcd80c, func3d88, func23aa, func783a, (in the ulfunc.h);
+3. And other;
+4. Destory this library;
+5. :tada: You did it.
 
